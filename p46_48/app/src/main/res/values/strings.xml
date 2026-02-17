@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">P46_48</string>
+
+    <string-array name="cities">
+        <item>Rajkot</item>
+        <item>Ahmedabad</item>
+        <item>Surat</item>
+        <item>Vadodara</item>
+        <item>Jamnagar</item>
+    </string-array>
+
+
+</resources>

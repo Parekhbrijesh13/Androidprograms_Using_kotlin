@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- (46) Sum CheckBoxes -->
+        <CheckBox
+            android:id="@+id/cb400"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="400" />
+
+        <CheckBox
+            android:id="@+id/cb700"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="700" />
+
+        <CheckBox
+            android:id="@+id/cb900"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="900" />
+
+        <Button
+            android:id="@+id/btnTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calculate Total" />
+
+        <TextView
+            android:id="@+id/txtTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="Total: 0"
+            android:textSize="18sp" />
+
+        <!-- (47) Bold / Italic -->
+        <CheckBox
+            android:id="@+id/cbBold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bold" />
+
+        <CheckBox
+            android:id="@+id/cbItalic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Italic" />
+
+        <TextView
+            android:id="@+id/txtUniversity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="Saurashtra University"
+            android:textSize="20sp" />
+
+        <!-- (48) ListView -->
+        <ListView
+            android:id="@+id/listCities"
+            android:layout_width="match_parent"
+            android:layout_height="300dp" />
+
+    </LinearLayout>
+
+</ScrollView>
